@@ -1,0 +1,25 @@
+html, body {
+    height: 100%;
+    margin: 0 ;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    background-color: blue;
+}
+
+header{
+    background-color: brown;
+    text-align: left;
+    padding: 15px;
+}
+
+header a{
+    color:aqua;
+    /** El primer valor aplica para top y botton y el segundo para left right**/
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main{}
